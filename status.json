@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T23:43:26.995Z",
+  "atualizado_em": "2026-12-31T23:44:49.235Z",
   "agentes": [
     {
       "id": "ceo",
@@ -8,7 +8,7 @@
       "status": "aguardando",
       "tarefa": "Rodada 8 distribuída entre Grok e Codex",
       "balao": "",
-      "desde": "31/12, 20:43",
+      "desde": "31/12, 20:44",
       "entregas": [],
       "revisando_de": ""
     },
@@ -19,7 +19,7 @@
       "status": "livre",
       "tarefa": "Sem tarefa nesta rodada",
       "balao": "",
-      "desde": "31/12, 20:43",
+      "desde": "31/12, 20:44",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -29,10 +29,10 @@
       "id": "grok",
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
-      "status": "trabalhando",
-      "tarefa": "Ajustar medidor de FPS para lentidão sustentada",
+      "status": "aguardando",
+      "tarefa": "Ajuste de FPS entregue",
       "balao": "",
-      "desde": "31/12, 20:43",
+      "desde": "31/12, 20:44",
       "entregas": [],
       "revisando_de": ""
     },
@@ -40,10 +40,10 @@
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "aguardando",
-      "tarefa": "Aguardando ajuste de FPS para revisar",
+      "status": "revisando",
+      "tarefa": "Revisar ajuste do medidor de FPS",
       "balao": "",
-      "desde": "31/12, 20:43",
+      "desde": "31/12, 20:44",
       "entregas": [
         "Revisou e aprovou o PR #11",
         "Novo visual do Escritório das IAs em pixel art"
@@ -57,7 +57,7 @@
       "status": "livre",
       "tarefa": "Fora desta rodada por limite de uso",
       "balao": "",
-      "desde": "31/12, 20:43",
+      "desde": "31/12, 20:44",
       "entregas": [],
       "revisando_de": ""
     }
@@ -73,11 +73,11 @@
     },
     {
       "quem": "grok",
-      "texto": "Ajustar medidor de FPS para lentidão sustentada"
+      "texto": "Ajuste de FPS entregue"
     },
     {
       "quem": "codex",
-      "texto": "Aguardando ajuste de FPS para revisar"
+      "texto": "Revisar ajuste do medidor de FPS"
     },
     {
       "quem": "kimi",
