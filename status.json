@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-31T22:51:52.813Z",
+  "atualizado_em": "2026-12-31T22:52:24.908Z",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Grok Bot",
       "papel": "CEO do Portal F&I",
       "status": "coordenando",
-      "tarefa": "Integrar as partes da rodada 7",
+      "tarefa": "Executar testes da versão integrada",
       "balao": "",
-      "desde": "31/12, 19:51",
+      "desde": "31/12, 19:52",
       "entregas": [],
       "revisando_de": ""
     },
@@ -19,7 +19,7 @@
       "status": "livre",
       "tarefa": "Voz e símbolo % corrigidos",
       "balao": "",
-      "desde": "31/12, 19:51",
+      "desde": "31/12, 19:52",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -32,7 +32,7 @@
       "status": "livre",
       "tarefa": "Abertura aprovada pelo Codex",
       "balao": "",
-      "desde": "31/12, 19:51",
+      "desde": "31/12, 19:52",
       "entregas": [],
       "revisando_de": ""
     },
@@ -43,7 +43,7 @@
       "status": "revisando",
       "tarefa": "Revisar correções de voz e nova função aditiva",
       "balao": "",
-      "desde": "31/12, 19:51",
+      "desde": "31/12, 19:52",
       "entregas": [
         "Revisou e aprovou o PR #11"
       ],
@@ -53,10 +53,10 @@
       "id": "kimi",
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
-      "status": "trabalhando",
-      "tarefa": "Trocar valor real antigo em fixture de teste por fictício",
+      "status": "revisando",
+      "tarefa": "Revisão cruzada da versão integrada",
       "balao": "",
-      "desde": "31/12, 19:51",
+      "desde": "31/12, 19:52",
       "entregas": [],
       "revisando_de": ""
     }
@@ -64,7 +64,7 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Integrar as partes da rodada 7"
+      "texto": "Executar testes da versão integrada"
     },
     {
       "quem": "claude",
@@ -80,7 +80,7 @@
     },
     {
       "quem": "kimi",
-      "texto": "Trocar valor real antigo em fixture de teste por fictício"
+      "texto": "Revisão cruzada da versão integrada"
     }
   ],
   "entregas": [
