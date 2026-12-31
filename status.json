@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T23:26:37.766Z",
+  "atualizado_em": "2026-12-31T23:28:22.037Z",
   "agentes": [
     {
       "id": "ceo",
@@ -8,7 +8,7 @@
       "status": "aguardando",
       "tarefa": "Rodada 8 distribuída entre Grok, Codex e Kimi",
       "balao": "",
-      "desde": "31/12, 20:26",
+      "desde": "31/12, 20:28",
       "entregas": [],
       "revisando_de": ""
     },
@@ -19,7 +19,7 @@
       "status": "livre",
       "tarefa": "Sem tarefa nesta rodada",
       "balao": "",
-      "desde": "31/12, 20:26",
+      "desde": "31/12, 20:28",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -30,9 +30,9 @@
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
       "status": "trabalhando",
-      "tarefa": "Finalizando testes da animação em 3D e 2D",
+      "tarefa": "Corrigir pontos da revisão e melhorar o logo",
       "balao": "",
-      "desde": "31/12, 20:26",
+      "desde": "31/12, 20:28",
       "entregas": [],
       "revisando_de": ""
     },
@@ -41,9 +41,9 @@
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
       "status": "aguardando",
-      "tarefa": "Revisão entregue com três pontos para corrigir",
+      "tarefa": "Aguardando correções do Grok",
       "balao": "",
-      "desde": "31/12, 20:26",
+      "desde": "31/12, 20:28",
       "entregas": [
         "Revisou e aprovou o PR #11",
         "Novo visual do Escritório das IAs em pixel art"
@@ -57,7 +57,7 @@
       "status": "revisando",
       "tarefa": "Conferir números e revisar animação",
       "balao": "",
-      "desde": "31/12, 20:26",
+      "desde": "31/12, 20:28",
       "entregas": [],
       "revisando_de": ""
     }
@@ -73,11 +73,11 @@
     },
     {
       "quem": "grok",
-      "texto": "Finalizando testes da animação em 3D e 2D"
+      "texto": "Corrigir pontos da revisão e melhorar o logo"
     },
     {
       "quem": "codex",
-      "texto": "Revisão entregue com três pontos para corrigir"
+      "texto": "Aguardando correções do Grok"
     },
     {
       "quem": "kimi",
