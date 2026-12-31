@@ -1,4 +1,4 @@
-const VERSION = "escritorio-ias-v1";
+const VERSION = "escritorio-ias-v2";
 const SHELL_CACHE = VERSION + "-shell";
 const DATA_CACHE = VERSION + "-data";
 const scope = self.registration.scope;

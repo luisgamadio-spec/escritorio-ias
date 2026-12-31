@@ -934,7 +934,7 @@ function measure(){
   else if(!stacked){
     const top=stage.getBoundingClientRect().top+window.scrollY;
     const bar=document.querySelector(".stage-bar").offsetHeight;
-    h=Math.round(clamp(window.innerHeight-top-bar-16,500,1240));
+    h=Math.round(clamp(window.innerHeight-top-bar-16-$("usage").offsetHeight-12,420,1240));
   }else h=Math.round(clamp(w*.75,570,1000));
   if(!dataRef.current)return;
   canvas.hidden=false;$("loading").hidden=true;
@@ -957,7 +957,90 @@ function connection(state,message){
   const note=$("connection-note");
   note.hidden=!message;note.textContent=message||"";
 }
+
+const USAGE_KEY="sb_publishable_jECr2uAxOdUmm2QQRDlX0g_7I_gyTF-";
+const USAGE_URL="https://ascgsuslggagznjaeurk.supabase.co/rest/v1/uso_ias?select=fonte,dados,atualizado_em";
+const usageCards=[
+  {id:"claude",name:"Claude",keys:["5h","semana","semana_fable"]},
+  {id:"chatgpt",name:"ChatGPT / Codex",keys:["5h","semana"]},
+  {id:"kimi",name:"Kimi",keys:["5h","mes","semana"]},
+  {id:"grok_cli",name:"Grok",keys:["semana"]}
+];
+const usagePeriods={"5h":"5 h",semana:"semana",semana_fable:"Fable/sem.",mes:"mês"};
+let usagePolling=false;
+function usageDate(v){
+  if(!v||typeof v!=="string")return "—";
+  if(!/^\d{4}-\d{2}-\d{2}/.test(v))return /^(?:[a-z]{3} )?\d{2}\/\d{2}\/\d{4} \d{2}:\d{2}$/i.test(v)?v:"—";
+  const d=new Date(v);
+  if(!Number.isFinite(d.getTime()))return "—";
+  return new Intl.DateTimeFormat("pt-BR",{timeZone:"America/Sao_Paulo",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(d).replace(",","");
+}
+function renderUsage(rows,failed=false){
+  const list=Array.isArray(rows)?rows:[];
+  const pc=list.find(r=>r&&r.fonte==="pc");
+  const bot=list.find(r=>r&&r.fonte==="grok_bot");
+  const data=pc?.dados&&typeof pc.dados==="object"?pc.dados:{};
+  const cli=data.grok_cli;
+  const grok=Number.isFinite(cli?.uso_semana_pct)&&cli.percentual_limite_disponivel!==false?cli:bot?.dados;
+  const fragment=document.createDocumentFragment();
+  for(const c of usageCards){
+    const d=(!failed&&(c.id==="grok_cli"?grok:data[c.id]))||{};
+    const card=el("div","usage-card");card.dataset.usage=c.id;
+    card.append(el("h3","",c.name));
+    if(c.id==="grok_cli")card.title="Limite compartilhado entre Grok Bot e Grok CLI";
+    const available=c.id==="chatgpt"||c.id==="grok_cli"||d.percentual_limite_disponivel===true;
+    const valid=failed||!available?[]:c.keys.filter(k=>Number.isFinite(d["uso_"+k+"_pct"]));
+    if(!valid.length)card.append(el("div","usage-empty","sem leitura"));
+    for(const k of valid){
+      const pct=Math.max(0,Math.min(100,d["uso_"+k+"_pct"]));
+      const text=pct.toLocaleString("pt-BR")+"%";
+      const row=el("div","usage-row"+(pct>80?" usage-high":""));
+      const reset=d["reset_"+k];
+      row.title=(k==="semana_fable"?"Claude — semana (Fable)":c.name+" — "+usagePeriods[k])+": "+text+(reset?" · reinicia em "+usageDate(reset):"");
+      const track=el("span","usage-track"),fill=el("span","usage-fill");
+      fill.style.width=pct+"%";track.append(fill);
+      track.setAttribute("role","meter");
+      track.setAttribute("aria-label",c.name+" — "+usagePeriods[k]);
+      track.setAttribute("aria-valuemin","0");track.setAttribute("aria-valuemax","100");
+      track.setAttribute("aria-valuenow",String(pct));
+      row.append(el("span","usage-window",usagePeriods[k]),track,el("b","usage-value",text));
+      card.append(row);
+    }
+    fragment.append(card);
+  }
+  $("usage-grid").replaceChildren(fragment);
+  const stamp=pc?.atualizado_em||bot?.atualizado_em;
+  const time=$("usage-time");
+  if(failed||!stamp)time.textContent="sem leitura";
+  else{
+    let label="Última leitura: "+usageDate(stamp);
+    const ms=Date.parse(stamp);
+    if(Number.isFinite(ms)&&Date.now()-ms>45*60*1000)label+=" (leitura antiga)";
+    time.textContent=label;
+    time.title="Horário de Brasília. A coleta ocorre a cada 15 minutos.";
+  }
+  $("usage").dataset.state=failed?"error":"ok";
+}
+async function refreshUsage(){
+  if(usagePolling)return;
+  usagePolling=true;
+  const ctrl=new AbortController();
+  const timer=setTimeout(()=>ctrl.abort(),10000);
+  try{
+    const r=await fetch(USAGE_URL,{headers:{apikey:USAGE_KEY,Authorization:"Bearer "+USAGE_KEY},cache:"no-store",credentials:"omit",signal:ctrl.signal});
+    if(!r.ok)throw new Error("HTTP "+r.status);
+    const rows=await r.json();
+    if(!Array.isArray(rows)||!rows.some(x=>x&&(x.fonte==="pc"||x.fonte==="grok_bot")))throw new Error("Sem leitura");
+    renderUsage(rows);
+  }catch(e){
+    renderUsage([],true);
+  }finally{
+    clearTimeout(timer);usagePolling=false;
+  }
+}
+
 async function poll(){
+  refreshUsage();
   if(polling)return;
   polling=true;
   const ctrl=new AbortController();
@@ -1002,7 +1085,7 @@ $("install").addEventListener("click",async()=>{
 });
 window.addEventListener("appinstalled",()=>{installEvent=null;$("install").hidden=true;});
 window.addEventListener("online",()=>poll());
-window.addEventListener("offline",()=>connection("offline","Sem conexão. Mostrando a última situação salva."));
+window.addEventListener("offline",()=>{renderUsage([],true);connection("offline","Sem conexão. Mostrando a última situação salva.");});
 document.addEventListener("visibilitychange",()=>{if(!document.hidden){poll();schedule();checkShell();}});
 setInterval(renderTime,10000);
 
@@ -1027,6 +1110,7 @@ try{
   if(saved)applyData(JSON.parse(saved));
 }catch(e){}
 new ResizeObserver(()=>measure()).observe(root);
+new ResizeObserver(()=>measure()).observe($("usage"));
 window.addEventListener("resize",measure);
 poll();schedule();
 

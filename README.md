@@ -89,3 +89,7 @@ O script recusa campos desconhecidos, status inválidos e textos que contenham v
 Os arquivos do aplicativo são buscados primeiro na rede; o cache do service worker é usado quando não há conexão. Ao alterar o conjunto de arquivos do aplicativo, atualize a lista `SHELL` e o nome `VERSION` em `sw.js`.
 
 Para executar localmente, sirva esta pasta por HTTP (por exemplo, `python3 -m http.server 8000`) e abra `http://localhost:8000/`.
+
+## Uso das IAs
+
+O quadro **Uso das IAs** consulta a cada 30 segundos, somente para leitura, os mesmos dados públicos do aplicativo [Uso das IAs](https://luisgamadio-spec.github.io/uso-ias/), com a mesma chave pública do frontend desse aplicativo. Se a consulta falhar, o quadro mostra **sem leitura** e o escritório continua funcionando. O horário exibido é o de Brasília.
