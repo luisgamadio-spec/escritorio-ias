@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-31T20:00:47-03:00",
+  "atualizado_em": "2026-12-31T23:06:24.655Z",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Grok Bot",
       "papel": "CEO do Portal F&I",
-      "status": "coordenando",
-      "tarefa": "Coordenando o novo visual do escritório",
-      "balao": "Novo visual do escritório",
-      "desde": "31/12, 20:00",
+      "status": "aguardando",
+      "tarefa": "Rodada 8 distribuída entre Grok, Codex e Kimi",
+      "balao": "",
+      "desde": "31/12, 20:06",
       "entregas": [],
       "revisando_de": ""
     },
@@ -17,9 +17,9 @@
       "nome": "Claude Code",
       "papel": "Engenharia principal",
       "status": "livre",
-      "tarefa": "Rodada 7 concluída",
+      "tarefa": "Sem tarefa nesta rodada",
       "balao": "",
-      "desde": "31/12, 19:58",
+      "desde": "31/12, 20:06",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -29,10 +29,10 @@
       "id": "grok",
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
-      "status": "livre",
-      "tarefa": "Rodada 7 concluída",
+      "status": "trabalhando",
+      "tarefa": "Animar todos os estados e formar o logo Brabus em 3D",
       "balao": "",
-      "desde": "31/12, 19:58",
+      "desde": "31/12, 20:06",
       "entregas": [],
       "revisando_de": ""
     },
@@ -40,10 +40,10 @@
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "trabalhando",
-      "tarefa": "Criando a interface de RPG do escritório",
-      "balao": "Criando a interface",
-      "desde": "31/12, 20:00",
+      "status": "revisando",
+      "tarefa": "Vasculhar todos os estados do Brabus Resultados",
+      "balao": "",
+      "desde": "31/12, 20:06",
       "entregas": [
         "Revisou e aprovou o PR #11"
       ],
@@ -53,10 +53,10 @@
       "id": "kimi",
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
-      "status": "trabalhando",
-      "tarefa": "Desenhando a guilda em pixel art",
-      "balao": "Desenhando a guilda",
-      "desde": "31/12, 20:00",
+      "status": "aguardando",
+      "tarefa": "Aguardando implementação para conferir e revisar",
+      "balao": "",
+      "desde": "31/12, 20:06",
       "entregas": [],
       "revisando_de": ""
     }
@@ -64,23 +64,23 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Coordenando o novo visual do escritório"
+      "texto": "Rodada 8 distribuída entre Grok, Codex e Kimi"
     },
     {
       "quem": "claude",
-      "texto": "Rodada 7 concluída"
+      "texto": "Sem tarefa nesta rodada"
     },
     {
       "quem": "grok",
-      "texto": "Rodada 7 concluída"
+      "texto": "Animar todos os estados e formar o logo Brabus em 3D"
     },
     {
       "quem": "codex",
-      "texto": "Criando a interface de RPG do escritório"
+      "texto": "Vasculhar todos os estados do Brabus Resultados"
     },
     {
       "quem": "kimi",
-      "texto": "Desenhando a guilda em pixel art"
+      "texto": "Aguardando implementação para conferir e revisar"
     }
   ],
   "entregas": [
