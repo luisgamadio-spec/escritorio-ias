@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-31T22:38:08.954Z",
+  "atualizado_em": "2026-12-31T22:46:07.980Z",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Grok Bot",
       "papel": "CEO do Portal F&I",
       "status": "coordenando",
-      "tarefa": "Coordenar a rodada 7",
+      "tarefa": "Integrar e coordenar a rodada 7",
       "balao": "",
-      "desde": "31/12, 19:38",
+      "desde": "31/12, 19:46",
       "entregas": [],
       "revisando_de": ""
     },
@@ -16,10 +16,10 @@
       "id": "claude",
       "nome": "Claude Code",
       "papel": "Engenharia principal",
-      "status": "trabalhando",
-      "tarefa": "Voz com transcrição ao vivo e símbolo %",
-      "balao": "Fazendo o ditado ao vivo.",
-      "desde": "31/12, 19:38",
+      "status": "aguardando",
+      "tarefa": "Voz e símbolo % concluídos; aguardando revisão",
+      "balao": "",
+      "desde": "31/12, 19:46",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -30,9 +30,9 @@
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
       "status": "trabalhando",
-      "tarefa": "Testes e prints da abertura em Three.js",
-      "balao": "Testando a nova abertura.",
-      "desde": "31/12, 19:38",
+      "tarefa": "Reduzir o vermelho da abertura e ajustar o texto",
+      "balao": "",
+      "desde": "31/12, 19:46",
       "entregas": [],
       "revisando_de": ""
     },
@@ -43,7 +43,7 @@
       "status": "aguardando",
       "tarefa": "Quantidades concluídas; aguardando revisão",
       "balao": "",
-      "desde": "31/12, 19:38",
+      "desde": "31/12, 19:46",
       "entregas": [
         "Revisou e aprovou o PR #11"
       ],
@@ -55,8 +55,8 @@
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
       "status": "revisando",
       "tarefa": "Conferir quantidades do Codex contra as RPCs",
-      "balao": "Conferindo os números.",
-      "desde": "31/12, 19:38",
+      "balao": "",
+      "desde": "31/12, 19:46",
       "entregas": [],
       "revisando_de": ""
     }
@@ -64,15 +64,15 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Coordenar a rodada 7"
+      "texto": "Integrar e coordenar a rodada 7"
     },
     {
       "quem": "claude",
-      "texto": "Voz com transcrição ao vivo e símbolo %"
+      "texto": "Voz e símbolo % concluídos; aguardando revisão"
     },
     {
       "quem": "grok",
-      "texto": "Testes e prints da abertura em Three.js"
+      "texto": "Reduzir o vermelho da abertura e ajustar o texto"
     },
     {
       "quem": "codex",
