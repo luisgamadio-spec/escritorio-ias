@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T22:29:59.209Z",
+  "atualizado_em": "2026-12-31T22:38:08.954Z",
   "agentes": [
     {
       "id": "ceo",
@@ -7,8 +7,8 @@
       "papel": "CEO do Portal F&I",
       "status": "coordenando",
       "tarefa": "Coordenar a rodada 7",
-      "balao": "Trabalho dividido entre as IAs.",
-      "desde": "31/12, 19:29",
+      "balao": "",
+      "desde": "31/12, 19:38",
       "entregas": [],
       "revisando_de": ""
     },
@@ -19,7 +19,7 @@
       "status": "trabalhando",
       "tarefa": "Voz com transcrição ao vivo e símbolo %",
       "balao": "Fazendo o ditado ao vivo.",
-      "desde": "31/12, 19:29",
+      "desde": "31/12, 19:38",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -30,9 +30,9 @@
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
       "status": "trabalhando",
-      "tarefa": "Abertura animada em Three.js",
-      "balao": "Criando a nova abertura.",
-      "desde": "31/12, 19:29",
+      "tarefa": "Testes e prints da abertura em Three.js",
+      "balao": "Testando a nova abertura.",
+      "desde": "31/12, 19:38",
       "entregas": [],
       "revisando_de": ""
     },
@@ -40,10 +40,10 @@
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "trabalhando",
-      "tarefa": "Quantidades do mês anterior em todas as comparações",
-      "balao": "Adicionando os valores anteriores.",
-      "desde": "31/12, 19:29",
+      "status": "aguardando",
+      "tarefa": "Quantidades concluídas; aguardando revisão",
+      "balao": "",
+      "desde": "31/12, 19:38",
       "entregas": [
         "Revisou e aprovou o PR #11"
       ],
@@ -53,10 +53,10 @@
       "id": "kimi",
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
-      "status": "aguardando",
-      "tarefa": "Aguardando para conferir os números e revisar",
-      "balao": "",
-      "desde": "31/12, 19:29",
+      "status": "revisando",
+      "tarefa": "Conferir quantidades do Codex contra as RPCs",
+      "balao": "Conferindo os números.",
+      "desde": "31/12, 19:38",
       "entregas": [],
       "revisando_de": ""
     }
@@ -72,15 +72,15 @@
     },
     {
       "quem": "grok",
-      "texto": "Abertura animada em Three.js"
+      "texto": "Testes e prints da abertura em Three.js"
     },
     {
       "quem": "codex",
-      "texto": "Quantidades do mês anterior em todas as comparações"
+      "texto": "Quantidades concluídas; aguardando revisão"
     },
     {
       "quem": "kimi",
-      "texto": "Aguardando para conferir os números e revisar"
+      "texto": "Conferir quantidades do Codex contra as RPCs"
     }
   ],
   "entregas": [
