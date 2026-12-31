@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T23:34:35.147Z",
+  "atualizado_em": "2026-12-31T23:40:41.682Z",
   "agentes": [
     {
       "id": "ceo",
@@ -8,7 +8,7 @@
       "status": "aguardando",
       "tarefa": "Rodada 8 distribuída entre Grok, Codex e Kimi",
       "balao": "",
-      "desde": "31/12, 20:34",
+      "desde": "31/12, 20:40",
       "entregas": [],
       "revisando_de": ""
     },
@@ -19,7 +19,7 @@
       "status": "livre",
       "tarefa": "Sem tarefa nesta rodada",
       "balao": "",
-      "desde": "31/12, 20:34",
+      "desde": "31/12, 20:40",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -29,10 +29,10 @@
       "id": "grok",
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
-      "status": "trabalhando",
-      "tarefa": "Corrigir pontos da revisão e melhorar o logo",
+      "status": "aguardando",
+      "tarefa": "Correções entregues; aguardando revisão",
       "balao": "",
-      "desde": "31/12, 20:34",
+      "desde": "31/12, 20:40",
       "entregas": [],
       "revisando_de": ""
     },
@@ -40,10 +40,10 @@
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "aguardando",
-      "tarefa": "Aguardando correções do Grok",
+      "status": "revisando",
+      "tarefa": "Revisar correções da animação",
       "balao": "",
-      "desde": "31/12, 20:34",
+      "desde": "31/12, 20:40",
       "entregas": [
         "Revisou e aprovou o PR #11",
         "Novo visual do Escritório das IAs em pixel art"
@@ -54,10 +54,10 @@
       "id": "kimi",
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
-      "status": "aguardando",
-      "tarefa": "Números conferidos; aguardando correções para nova revisão",
+      "status": "revisando",
+      "tarefa": "Revisar correções e conferir privacidade",
       "balao": "",
-      "desde": "31/12, 20:34",
+      "desde": "31/12, 20:40",
       "entregas": [],
       "revisando_de": ""
     }
@@ -73,15 +73,15 @@
     },
     {
       "quem": "grok",
-      "texto": "Corrigir pontos da revisão e melhorar o logo"
+      "texto": "Correções entregues; aguardando revisão"
     },
     {
       "quem": "codex",
-      "texto": "Aguardando correções do Grok"
+      "texto": "Revisar correções da animação"
     },
     {
       "quem": "kimi",
-      "texto": "Números conferidos; aguardando correções para nova revisão"
+      "texto": "Revisar correções e conferir privacidade"
     }
   ],
   "entregas": [
