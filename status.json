@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-31T22:52:31.467Z",
+  "atualizado_em": "2026-12-31T22:58:50.100Z",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Grok Bot",
       "papel": "CEO do Portal F&I",
-      "status": "coordenando",
-      "tarefa": "Executar testes da versão integrada",
+      "status": "aguardando",
+      "tarefa": "Aguardando o próximo pedido",
       "balao": "",
-      "desde": "31/12, 19:52",
+      "desde": "31/12, 19:58",
       "entregas": [],
       "revisando_de": ""
     },
@@ -17,9 +17,9 @@
       "nome": "Claude Code",
       "papel": "Engenharia principal",
       "status": "livre",
-      "tarefa": "Voz e símbolo % corrigidos",
+      "tarefa": "Rodada 7 concluída",
       "balao": "",
-      "desde": "31/12, 19:52",
+      "desde": "31/12, 19:58",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -30,9 +30,9 @@
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
       "status": "livre",
-      "tarefa": "Abertura aprovada pelo Codex",
+      "tarefa": "Rodada 7 concluída",
       "balao": "",
-      "desde": "31/12, 19:52",
+      "desde": "31/12, 19:58",
       "entregas": [],
       "revisando_de": ""
     },
@@ -41,9 +41,9 @@
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
       "status": "livre",
-      "tarefa": "Revisões de voz e abertura aprovadas",
+      "tarefa": "Rodada 7 concluída",
       "balao": "",
-      "desde": "31/12, 19:52",
+      "desde": "31/12, 19:58",
       "entregas": [
         "Revisou e aprovou o PR #11"
       ],
@@ -53,10 +53,10 @@
       "id": "kimi",
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
-      "status": "revisando",
-      "tarefa": "Revisão cruzada da versão integrada",
+      "status": "livre",
+      "tarefa": "Rodada 7 concluída",
       "balao": "",
-      "desde": "31/12, 19:52",
+      "desde": "31/12, 19:58",
       "entregas": [],
       "revisando_de": ""
     }
@@ -64,23 +64,23 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Executar testes da versão integrada"
+      "texto": "Aguardando o próximo pedido"
     },
     {
       "quem": "claude",
-      "texto": "Voz e símbolo % corrigidos"
+      "texto": "Rodada 7 concluída"
     },
     {
       "quem": "grok",
-      "texto": "Abertura aprovada pelo Codex"
+      "texto": "Rodada 7 concluída"
     },
     {
       "quem": "codex",
-      "texto": "Revisões de voz e abertura aprovadas"
+      "texto": "Rodada 7 concluída"
     },
     {
       "quem": "kimi",
-      "texto": "Revisão cruzada da versão integrada"
+      "texto": "Rodada 7 concluída"
     }
   ],
   "entregas": [
