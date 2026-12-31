@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T22:46:23.938Z",
+  "atualizado_em": "2026-12-31T22:47:37.936Z",
   "agentes": [
     {
       "id": "ceo",
@@ -8,7 +8,7 @@
       "status": "coordenando",
       "tarefa": "Integrar e coordenar a rodada 7",
       "balao": "",
-      "desde": "31/12, 19:46",
+      "desde": "31/12, 19:47",
       "entregas": [],
       "revisando_de": ""
     },
@@ -16,10 +16,10 @@
       "id": "claude",
       "nome": "Claude Code",
       "papel": "Engenharia principal",
-      "status": "aguardando",
-      "tarefa": "Voz e símbolo % concluídos; aguardando revisão",
+      "status": "trabalhando",
+      "tarefa": "Corrigir voz apontada pelo Codex e criar função aditiva",
       "balao": "",
-      "desde": "31/12, 19:46",
+      "desde": "31/12, 19:47",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -32,7 +32,7 @@
       "status": "trabalhando",
       "tarefa": "Reduzir o vermelho da abertura e ajustar o texto",
       "balao": "",
-      "desde": "31/12, 19:46",
+      "desde": "31/12, 19:47",
       "entregas": [],
       "revisando_de": ""
     },
@@ -40,10 +40,10 @@
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "revisando",
-      "tarefa": "Revisar voz e símbolo % feitos pelo Claude",
+      "status": "aguardando",
+      "tarefa": "Revisão da voz entregue; aguardando correções",
       "balao": "",
-      "desde": "31/12, 19:46",
+      "desde": "31/12, 19:47",
       "entregas": [
         "Revisou e aprovou o PR #11"
       ],
@@ -56,7 +56,7 @@
       "status": "revisando",
       "tarefa": "Conferir quantidades do Codex contra as RPCs",
       "balao": "",
-      "desde": "31/12, 19:46",
+      "desde": "31/12, 19:47",
       "entregas": [],
       "revisando_de": ""
     }
@@ -68,7 +68,7 @@
     },
     {
       "quem": "claude",
-      "texto": "Voz e símbolo % concluídos; aguardando revisão"
+      "texto": "Corrigir voz apontada pelo Codex e criar função aditiva"
     },
     {
       "quem": "grok",
@@ -76,7 +76,7 @@
     },
     {
       "quem": "codex",
-      "texto": "Revisar voz e símbolo % feitos pelo Claude"
+      "texto": "Revisão da voz entregue; aguardando correções"
     },
     {
       "quem": "kimi",
