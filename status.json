@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-31T23:49:30.778Z",
+  "atualizado_em": "2026-12-31T23:58:11.802Z",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Grok Bot",
       "papel": "CEO do Portal F&I",
-      "status": "coordenando",
-      "tarefa": "Testar movimento em cada estado após o merge",
+      "status": "aguardando",
+      "tarefa": "Aguardando próximo pedido",
       "balao": "",
-      "desde": "31/12, 20:49",
+      "desde": "31/12, 20:58",
       "entregas": [],
       "revisando_de": ""
     },
@@ -17,9 +17,9 @@
       "nome": "Claude Code",
       "papel": "Engenharia principal",
       "status": "livre",
-      "tarefa": "Sem tarefa nesta rodada",
+      "tarefa": "Disponível",
       "balao": "",
-      "desde": "31/12, 20:49",
+      "desde": "31/12, 20:58",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -30,9 +30,9 @@
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
       "status": "livre",
-      "tarefa": "Rodada 8 mesclada",
+      "tarefa": "Rodada 8 concluída",
       "balao": "",
-      "desde": "31/12, 20:49",
+      "desde": "31/12, 20:58",
       "entregas": [],
       "revisando_de": ""
     },
@@ -41,9 +41,9 @@
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
       "status": "livre",
-      "tarefa": "Rodada 8 mesclada",
+      "tarefa": "Rodada 8 concluída",
       "balao": "",
-      "desde": "31/12, 20:49",
+      "desde": "31/12, 20:58",
       "entregas": [
         "Revisou e aprovou o PR #11",
         "Novo visual do Escritório das IAs em pixel art"
@@ -55,9 +55,9 @@
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
       "status": "livre",
-      "tarefa": "Rodada 8 mesclada",
+      "tarefa": "Rodada 8 concluída",
       "balao": "",
-      "desde": "31/12, 20:49",
+      "desde": "31/12, 20:58",
       "entregas": [],
       "revisando_de": ""
     }
@@ -65,23 +65,23 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Testar movimento em cada estado após o merge"
+      "texto": "Aguardando próximo pedido"
     },
     {
       "quem": "claude",
-      "texto": "Sem tarefa nesta rodada"
+      "texto": "Disponível"
     },
     {
       "quem": "grok",
-      "texto": "Rodada 8 mesclada"
+      "texto": "Rodada 8 concluída"
     },
     {
       "quem": "codex",
-      "texto": "Rodada 8 mesclada"
+      "texto": "Rodada 8 concluída"
     },
     {
       "quem": "kimi",
-      "texto": "Rodada 8 mesclada"
+      "texto": "Rodada 8 concluída"
     }
   ],
   "entregas": [
