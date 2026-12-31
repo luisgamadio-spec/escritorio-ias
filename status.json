@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T20:22:46-03:00",
+  "atualizado_em": "2026-12-31T23:25:39.043Z",
   "agentes": [
     {
       "id": "ceo",
@@ -8,7 +8,7 @@
       "status": "aguardando",
       "tarefa": "Rodada 8 distribuída entre Grok, Codex e Kimi",
       "balao": "",
-      "desde": "31/12, 20:07",
+      "desde": "31/12, 20:25",
       "entregas": [],
       "revisando_de": ""
     },
@@ -19,7 +19,7 @@
       "status": "livre",
       "tarefa": "Sem tarefa nesta rodada",
       "balao": "",
-      "desde": "31/12, 20:07",
+      "desde": "31/12, 20:25",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -30,9 +30,9 @@
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
       "status": "trabalhando",
-      "tarefa": "Animar todos os estados e formar o logo Brabus em 3D",
+      "tarefa": "Finalizando testes da animação em 3D e 2D",
       "balao": "",
-      "desde": "31/12, 20:07",
+      "desde": "31/12, 20:25",
       "entregas": [],
       "revisando_de": ""
     },
@@ -40,10 +40,10 @@
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "aguardando",
-      "tarefa": "Auditoria concluída; aguardando o Grok para revisar",
+      "status": "revisando",
+      "tarefa": "Revisar animação em todos os estados",
       "balao": "",
-      "desde": "31/12, 20:22",
+      "desde": "31/12, 20:25",
       "entregas": [
         "Revisou e aprovou o PR #11",
         "Novo visual do Escritório das IAs em pixel art"
@@ -54,10 +54,10 @@
       "id": "kimi",
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
-      "status": "aguardando",
-      "tarefa": "Aguardando implementação para conferir e revisar",
+      "status": "revisando",
+      "tarefa": "Conferir números e revisar animação",
       "balao": "",
-      "desde": "31/12, 20:22",
+      "desde": "31/12, 20:25",
       "entregas": [],
       "revisando_de": ""
     }
@@ -73,15 +73,15 @@
     },
     {
       "quem": "grok",
-      "texto": "Animar todos os estados e formar o logo Brabus em 3D"
+      "texto": "Finalizando testes da animação em 3D e 2D"
     },
     {
       "quem": "codex",
-      "texto": "Auditoria concluída; aguardando o Grok para revisar"
+      "texto": "Revisar animação em todos os estados"
     },
     {
       "quem": "kimi",
-      "texto": "Aguardando implementação para conferir e revisar"
+      "texto": "Conferir números e revisar animação"
     }
   ],
   "entregas": [
