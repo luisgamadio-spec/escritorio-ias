@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-31T23:44:49.235Z",
+  "atualizado_em": "2026-12-31T23:45:24.562Z",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Grok Bot",
       "papel": "CEO do Portal F&I",
       "status": "aguardando",
-      "tarefa": "Rodada 8 distribuída entre Grok e Codex",
+      "tarefa": "PR da rodada 8 aberto; testes finais em execução",
       "balao": "",
-      "desde": "31/12, 20:44",
+      "desde": "31/12, 20:45",
       "entregas": [],
       "revisando_de": ""
     },
@@ -19,7 +19,7 @@
       "status": "livre",
       "tarefa": "Sem tarefa nesta rodada",
       "balao": "",
-      "desde": "31/12, 20:44",
+      "desde": "31/12, 20:45",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -29,10 +29,10 @@
       "id": "grok",
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
-      "status": "aguardando",
-      "tarefa": "Ajuste de FPS entregue",
+      "status": "livre",
+      "tarefa": "Animação concluída e aprovada",
       "balao": "",
-      "desde": "31/12, 20:44",
+      "desde": "31/12, 20:45",
       "entregas": [],
       "revisando_de": ""
     },
@@ -40,10 +40,10 @@
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "revisando",
-      "tarefa": "Revisar ajuste do medidor de FPS",
+      "status": "livre",
+      "tarefa": "Revisão final aprovada",
       "balao": "",
-      "desde": "31/12, 20:44",
+      "desde": "31/12, 20:45",
       "entregas": [
         "Revisou e aprovou o PR #11",
         "Novo visual do Escritório das IAs em pixel art"
@@ -57,7 +57,7 @@
       "status": "livre",
       "tarefa": "Fora desta rodada por limite de uso",
       "balao": "",
-      "desde": "31/12, 20:44",
+      "desde": "31/12, 20:45",
       "entregas": [],
       "revisando_de": ""
     }
@@ -65,7 +65,7 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Rodada 8 distribuída entre Grok e Codex"
+      "texto": "PR da rodada 8 aberto; testes finais em execução"
     },
     {
       "quem": "claude",
@@ -73,11 +73,11 @@
     },
     {
       "quem": "grok",
-      "texto": "Ajuste de FPS entregue"
+      "texto": "Animação concluída e aprovada"
     },
     {
       "quem": "codex",
-      "texto": "Revisar ajuste do medidor de FPS"
+      "texto": "Revisão final aprovada"
     },
     {
       "quem": "kimi",
