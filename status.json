@@ -1,12 +1,12 @@
 {
-  "atualizado_em": "2026-12-31T22:51:33.029Z",
+  "atualizado_em": "2026-12-31T22:51:52.813Z",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Grok Bot",
       "papel": "CEO do Portal F&I",
       "status": "coordenando",
-      "tarefa": "Integrar e coordenar a rodada 7",
+      "tarefa": "Integrar as partes da rodada 7",
       "balao": "",
       "desde": "31/12, 19:51",
       "entregas": [],
@@ -16,8 +16,8 @@
       "id": "claude",
       "nome": "Claude Code",
       "papel": "Engenharia principal",
-      "status": "trabalhando",
-      "tarefa": "Corrigir voz apontada pelo Codex e criar função aditiva",
+      "status": "livre",
+      "tarefa": "Voz e símbolo % corrigidos",
       "balao": "",
       "desde": "31/12, 19:51",
       "entregas": [
@@ -29,8 +29,8 @@
       "id": "grok",
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
-      "status": "aguardando",
-      "tarefa": "Abertura ajustada; aguardando revisão",
+      "status": "livre",
+      "tarefa": "Abertura aprovada pelo Codex",
       "balao": "",
       "desde": "31/12, 19:51",
       "entregas": [],
@@ -41,7 +41,7 @@
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
       "status": "revisando",
-      "tarefa": "Revisar abertura em Three.js feita pelo Grok",
+      "tarefa": "Revisar correções de voz e nova função aditiva",
       "balao": "",
       "desde": "31/12, 19:51",
       "entregas": [
@@ -64,19 +64,19 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Integrar e coordenar a rodada 7"
+      "texto": "Integrar as partes da rodada 7"
     },
     {
       "quem": "claude",
-      "texto": "Corrigir voz apontada pelo Codex e criar função aditiva"
+      "texto": "Voz e símbolo % corrigidos"
     },
     {
       "quem": "grok",
-      "texto": "Abertura ajustada; aguardando revisão"
+      "texto": "Abertura aprovada pelo Codex"
     },
     {
       "quem": "codex",
-      "texto": "Revisar abertura em Three.js feita pelo Grok"
+      "texto": "Revisar correções de voz e nova função aditiva"
     },
     {
       "quem": "kimi",
