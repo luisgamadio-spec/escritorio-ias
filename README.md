@@ -72,7 +72,7 @@ A tela consulta os dados a cada 30 segundos depois que a nova versão chega ao G
 | `agentes` | Lista com um ou mais personagens. Os que não forem enviados permanecem como estão. |
 | `agentes[].id` | Obrigatório: `ceo`, `claude`, `grok`, `codex` ou `kimi`. |
 | `agentes[].nome`, `papel` | Nome e função exibidos abaixo da mesa. |
-| `agentes[].status` | `coordenando`, `trabalhando`, `aguardando`, `revisando` ou `livre`. Quem está livre às vezes vai até o café. |
+| `agentes[].status` | `coordenando`, `trabalhando`, `aguardando`, `revisando` ou `livre`. Quem está livre fica parado. |
 | `agentes[].tarefa` | Descrição da tarefa, exibida no painel. |
 | `agentes[].balao` | Texto curto acima do personagem (até 120 caracteres). Se a tarefa ou o status mudar e este campo não for enviado, o script gera um resumo. |
 | `agentes[].desde` | Texto indicando desde quando o personagem está nessa situação. Pode ficar vazio. |
@@ -85,6 +85,8 @@ A tela consulta os dados a cada 30 segundos depois que a nova versão chega ao G
 O script recusa campos desconhecidos, status inválidos e textos que contenham valores financeiros, documentos, e-mails ou credenciais. Essa verificação é automática e não substitui a revisão: nunca escreva nomes de clientes nem dados do negócio.
 
 ## Atualizações do aplicativo
+
+Na pasta de desenvolvimento, execute `node build.cjs` para gerar `repo/app.js` com `cena.js` e `controller.js`. A interface usa a fonte local VT323 (licença em `OFL.txt`). A preferência de movimento reduzido mantém a cena estática.
 
 Os arquivos do aplicativo são buscados primeiro na rede; o cache do service worker é usado quando não há conexão. Ao alterar o conjunto de arquivos do aplicativo, atualize a lista `SHELL` e o nome `VERSION` em `sw.js`.
 

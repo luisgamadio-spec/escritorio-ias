@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="12" shape-rendering="crispEdges">
+<g fill="#ff963c">
+<!-- castle -->
+<path d="M1 2h1v2h1V2h1v3h1V1h2v4h1V2h1v2h1V2h1v9H7V8H5v3H1z"/>
+<!-- party -->
+<path d="M13 4h2v3h-2zm8 0h2v3h-2zM16 2h4v4h-4zm0 5h4v1h1v3h-6V8h1zm-4 1h2v3h-2zm10 0h2v3h-2z"/>
+<!-- shield -->
+<path d="M25 2h3V1h4v1h3v5h-1v2h-2v1h-1v1h-2v-1h-1V9h-2V7h-1z"/>
+<!-- bolt -->
+<path d="M42 0h4l-3 5h3l-7 7 2-5h-3z"/>
+<!-- book -->
+<path d="M49 2h1V1h9v8h-8v1h8v1H49z"/>
+</g>
+<path fill="#ffdf93" d="M1 5h3v1H1zm7 0h3v1H8zm8-3h4v2h-4zm10 1h4v6h-1V8h-2V6h-1zm16-3h3l-4 5h-2zm9 1h1v7h-1z"/>
+<path fill="#75300c" d="M31 3h3v3h-1v2h-2zm22 0h5v1h-5zm0 2h4v1h-4z"/>
+<g fill="#ffda90">
+<path d="M62 2h3v8h-3zm5 0h3v8h-3zM74 1l8 5-8 5z"/>
+<path d="M87 1h5v1h1V0h2v5h-5V3h-2v1h-1v4h1v1h4V7h2v2h-1v1h-1v1h-5v-1h-1V9h-1V3h1V2h1z"/>
+<path d="M101 0h2v4h3l-4 4-4-4h3zM97 8h2v1h6V8h2v3H97z"/>
+<path d="M109 3h1V2h8v1h1v6h-6l-3 3V9h-1z"/>
+</g>
+<path fill="#492106" d="M111 5h1v1h-1zm2 0h1v1h-1zm2 0h1v1h-1z"/>
+</svg>

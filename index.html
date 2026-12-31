@@ -13,54 +13,44 @@
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="preload" as="font" href="./VT323-Regular.ttf" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="./style.css">
 <script src="./app.js" defer></script>
 </head>
 <body>
 <div id="root">
 <header>
- <div class="brand">
-  <img src="./icons/icon-192.png" alt="" width="46" height="46">
-  <div><div class="eyebrow">PORTAL F&amp;I <span>///</span> EQUIPE NA NUVEM</div><h1>Escritório das IAs</h1></div>
- </div>
- <div class="tools">
-  <div class="sync" id="sync" data-state="loading"><strong id="sync-state">Conectando…</strong><span id="updated">Aguardando dados</span></div>
-  <button type="button" id="pause">Pausar animação</button>
-  <button type="button" id="refresh">Atualizar</button>
-  <button type="button" id="install" class="primary" hidden>Instalar app</button>
- </div>
+ <img src="./icons/icon-192.png" alt="" width="56" height="56">
+ <h1>Escritório <span>das IAs</span></h1>
+ <div class="filigree"></div>
+ <div id="sync"><strong id="sync-state">Conectando…</strong> <span id="updated"></span></div>
+ <button id="pause" title="Pausar animação"><span>Pausar</span></button>
+ <button id="refresh" title="Atualizar" aria-label="Atualizar"><span>Atualizar</span></button>
+ <button id="install" title="Instalar app" aria-label="Instalar app" hidden><span>Instalar app</span></button>
 </header>
-<div id="connection-note" class="note" role="status" hidden></div>
+<div id="connection-note" role="status" hidden></div>
 <main>
- <section class="stage-wrap" aria-label="Escritório">
-  <div class="stage-bar">
-   <span class="eyebrow">PLANTA DO ESCRITÓRIO <span class="muted">/ Selecione uma pessoa para ver os detalhes</span></span>
-   <div class="legend"><span><i class="dot trabalhando"></i>Trabalhando</span><span><i class="dot revisando"></i>Revisando</span><span><i class="dot livre"></i>Livre / aguardando</span></div>
-  </div>
-  <canvas id="office" role="img" aria-label="Escritório animado visto de cima com Grok Bot, Claude Code, Grok Build, Codex e Kimi K3. Os detalhes também estão disponíveis no painel lateral." hidden></canvas>
-  <div id="loading">Carregando o escritório…</div>
+ <section class="stage-wrap">
+  <h2>Salão principal <small id="active-count"></small></h2>
+  <div id="map"><canvas id="office" role="img" aria-label="Mapa do escritório. Selecione um personagem ou use a lista da equipe." hidden></canvas>
+  <div id="loading">Carregando o escritório…</div></div>
+  <div id="console" aria-live="polite"></div>
  </section>
- <section id="usage" class="usage" aria-labelledby="usage-title">
-  <div class="usage-head">
-   <div class="eyebrow">QUADRO DE ENERGIA</div>
-   <h2 id="usage-title">Uso das IAs</h2>
-   <div id="usage-time" class="usage-time">Carregando…</div>
-  </div>
-  <div id="usage-grid" class="usage-grid"></div>
- </section>
- <aside id="panel" aria-label="Situação da equipe">
+ <aside id="panel" aria-label="Equipe e personagem">
+  <section id="party"><h2>Equipe</h2><div id="team"></div></section>
   <section id="detail" tabindex="-1" hidden></section>
-  <section>
-   <div class="section-head"><h2>O que está acontecendo agora</h2><span id="active-count" class="count"></span></div>
-   <div id="team"></div>
+ </aside>
+ <aside class="right" aria-label="Uso e entregas">
+  <section id="usage">
+   <h2 id="usage-title">Uso das IAs</h2>
+   <div id="usage-grid"></div>
+   <div id="usage-time">Carregando…</div>
   </section>
-  <section>
-   <div class="section-head"><h2>Últimas entregas</h2><span class="count">HISTÓRICO</span></div>
-   <div id="deliveries"></div>
-  </section>
-  <p id="recorded" class="recorded"></p>
+  <section id="journal"><h2>Últimas entregas</h2><div id="deliveries"></div></section>
  </aside>
 </main>
+<footer id="recorded"></footer>
+<dialog aria-label="Ficha do personagem"></dialog>
 </div>
 </body>
 </html>
