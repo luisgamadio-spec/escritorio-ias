@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-31T19:21:00-03:00",
+  "atualizado_em": "2026-12-31T22:25:46.215Z",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Grok Bot",
       "papel": "CEO do Portal F&I",
-      "status": "aguardando",
-      "tarefa": "Ajuste do mês anterior entregue e conferido no portal real. Aguardando o teste do Luis.",
-      "balao": "Aguardando teste do Luis",
-      "desde": "31/12, 19:21",
+      "status": "coordenando",
+      "tarefa": "Rodada 7 do Brabus Resultados",
+      "balao": "Investigando a falha de voz.",
+      "desde": "31/12, 19:26",
       "entregas": [],
       "revisando_de": ""
     },
@@ -16,10 +16,10 @@
       "id": "claude",
       "nome": "Claude Code",
       "papel": "Engenharia principal",
-      "status": "livre",
-      "tarefa": "Livre.",
-      "balao": "Livre",
-      "desde": "",
+      "status": "trabalhando",
+      "tarefa": "Rodada 7: voz ao vivo e quantidades do mês anterior",
+      "balao": "Começando a rodada 7.",
+      "desde": "31/12, 19:26",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -30,9 +30,9 @@
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
       "status": "livre",
-      "tarefa": "Livre.",
-      "balao": "Livre",
-      "desde": "",
+      "tarefa": "Sem tarefa no momento",
+      "balao": "",
+      "desde": "31/12, 19:26",
       "entregas": [],
       "revisando_de": ""
     },
@@ -40,10 +40,10 @@
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "livre",
-      "tarefa": "Livre.",
-      "balao": "Livre",
-      "desde": "",
+      "status": "aguardando",
+      "tarefa": "Aguardando a rodada 7 para revisão",
+      "balao": "",
+      "desde": "31/12, 19:26",
       "entregas": [
         "Revisou e aprovou o PR #11"
       ],
@@ -54,9 +54,9 @@
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
       "status": "livre",
-      "tarefa": "Livre.",
-      "balao": "Livre",
-      "desde": "",
+      "tarefa": "Sem tarefa no momento",
+      "balao": "",
+      "desde": "31/12, 19:26",
       "entregas": [],
       "revisando_de": ""
     }
@@ -64,23 +64,23 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Ajuste do mês anterior entregue e conferido no portal real. Aguardando o teste do Luis."
+      "texto": "Rodada 7 do Brabus Resultados"
     },
     {
       "quem": "claude",
-      "texto": "Livre."
+      "texto": "Rodada 7: voz ao vivo e quantidades do mês anterior"
     },
     {
       "quem": "grok",
-      "texto": "Livre."
+      "texto": "Sem tarefa no momento"
     },
     {
       "quem": "codex",
-      "texto": "Livre."
+      "texto": "Aguardando a rodada 7 para revisão"
     },
     {
       "quem": "kimi",
-      "texto": "Livre."
+      "texto": "Sem tarefa no momento"
     }
   ],
   "entregas": [
