@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T23:28:22.037Z",
+  "atualizado_em": "2026-12-31T23:34:35.147Z",
   "agentes": [
     {
       "id": "ceo",
@@ -8,7 +8,7 @@
       "status": "aguardando",
       "tarefa": "Rodada 8 distribuída entre Grok, Codex e Kimi",
       "balao": "",
-      "desde": "31/12, 20:28",
+      "desde": "31/12, 20:34",
       "entregas": [],
       "revisando_de": ""
     },
@@ -19,7 +19,7 @@
       "status": "livre",
       "tarefa": "Sem tarefa nesta rodada",
       "balao": "",
-      "desde": "31/12, 20:28",
+      "desde": "31/12, 20:34",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -32,7 +32,7 @@
       "status": "trabalhando",
       "tarefa": "Corrigir pontos da revisão e melhorar o logo",
       "balao": "",
-      "desde": "31/12, 20:28",
+      "desde": "31/12, 20:34",
       "entregas": [],
       "revisando_de": ""
     },
@@ -43,7 +43,7 @@
       "status": "aguardando",
       "tarefa": "Aguardando correções do Grok",
       "balao": "",
-      "desde": "31/12, 20:28",
+      "desde": "31/12, 20:34",
       "entregas": [
         "Revisou e aprovou o PR #11",
         "Novo visual do Escritório das IAs em pixel art"
@@ -54,10 +54,10 @@
       "id": "kimi",
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
-      "status": "revisando",
-      "tarefa": "Conferir números e revisar animação",
+      "status": "aguardando",
+      "tarefa": "Números conferidos; aguardando correções para nova revisão",
       "balao": "",
-      "desde": "31/12, 20:28",
+      "desde": "31/12, 20:34",
       "entregas": [],
       "revisando_de": ""
     }
@@ -81,7 +81,7 @@
     },
     {
       "quem": "kimi",
-      "texto": "Conferir números e revisar animação"
+      "texto": "Números conferidos; aguardando correções para nova revisão"
     }
   ],
   "entregas": [
