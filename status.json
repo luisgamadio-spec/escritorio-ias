@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T23:43:14.488Z",
+  "atualizado_em": "2026-12-31T23:43:26.995Z",
   "agentes": [
     {
       "id": "ceo",
@@ -30,7 +30,7 @@
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
       "status": "trabalhando",
-      "tarefa": "Aguardando ajuste do medidor de FPS",
+      "tarefa": "Ajustar medidor de FPS para lentidão sustentada",
       "balao": "",
       "desde": "31/12, 20:43",
       "entregas": [],
@@ -41,7 +41,7 @@
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
       "status": "aguardando",
-      "tarefa": "Revisão entregue; aguardando ajuste de FPS",
+      "tarefa": "Aguardando ajuste de FPS para revisar",
       "balao": "",
       "desde": "31/12, 20:43",
       "entregas": [
@@ -73,11 +73,11 @@
     },
     {
       "quem": "grok",
-      "texto": "Aguardando ajuste do medidor de FPS"
+      "texto": "Ajustar medidor de FPS para lentidão sustentada"
     },
     {
       "quem": "codex",
-      "texto": "Revisão entregue; aguardando ajuste de FPS"
+      "texto": "Aguardando ajuste de FPS para revisar"
     },
     {
       "quem": "kimi",
