@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="description" content="Acompanhe a equipe de IAs do Portal F&amp;I em um escritório animado.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Escritório IAs">
+<title>Escritório das IAs</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
+<link rel="stylesheet" href="./style.css">
+<script src="./app.js" defer></script>
+</head>
+<body>
+<div id="root">
+<header>
+ <div class="brand">
+  <img src="./icons/icon-192.png" alt="" width="46" height="46">
+  <div><div class="eyebrow">PORTAL F&amp;I <span>///</span> EQUIPE NA NUVEM</div><h1>Escritório das IAs</h1></div>
+ </div>
+ <div class="tools">
+  <div class="sync" id="sync" data-state="loading"><strong id="sync-state">Conectando…</strong><span id="updated">Aguardando dados</span></div>
+  <button type="button" id="pause">Pausar animação</button>
+  <button type="button" id="refresh">Atualizar</button>
+  <button type="button" id="install" class="primary" hidden>Instalar app</button>
+ </div>
+</header>
+<div id="connection-note" class="note" role="status" hidden></div>
+<main>
+ <section class="stage-wrap" aria-label="Escritório">
+  <div class="stage-bar">
+   <span class="eyebrow">PLANTA DO ESCRITÓRIO <span class="muted">/ Selecione uma pessoa para ver os detalhes</span></span>
+   <div class="legend"><span><i class="dot trabalhando"></i>Trabalhando</span><span><i class="dot revisando"></i>Revisando</span><span><i class="dot livre"></i>Livre / aguardando</span></div>
+  </div>
+  <canvas id="office" role="img" aria-label="Escritório animado visto de cima com Grok Bot, Claude Code, Grok Build, Codex e Kimi K3. Os detalhes também estão disponíveis no painel lateral." hidden></canvas>
+  <div id="loading">Carregando o escritório…</div>
+ </section>
+ <aside id="panel" aria-label="Situação da equipe">
+  <section id="detail" tabindex="-1" hidden></section>
+  <section>
+   <div class="section-head"><h2>O que está acontecendo agora</h2><span id="active-count" class="count"></span></div>
+   <div id="team"></div>
+  </section>
+  <section>
+   <div class="section-head"><h2>Últimas entregas</h2><span class="count">HISTÓRICO</span></div>
+   <div id="deliveries"></div>
+  </section>
+  <p id="recorded" class="recorded"></p>
+ </aside>
+</main>
+</div>
+</body>
+</html>

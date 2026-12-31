@@ -1,0 +1,100 @@
+{
+  "atualizado_em": "2026-12-31T19:05:00-03:00",
+  "agentes": [
+    {
+      "id": "ceo",
+      "nome": "Grok Bot",
+      "papel": "CEO do Portal F&I",
+      "status": "coordenando",
+      "tarefa": "Coordenando o ajuste final do Brabus Resultados v2: mostrar o mês anterior ao lado das variações.",
+      "balao": "Coordenando o ajuste final",
+      "desde": "31/12, 19:05",
+      "entregas": [],
+      "revisando_de": ""
+    },
+    {
+      "id": "claude",
+      "nome": "Claude Code",
+      "papel": "Engenharia principal",
+      "status": "trabalhando",
+      "tarefa": "Incluindo o valor do mês anterior ao lado das variações no Brabus Resultados v2.",
+      "balao": "Ajuste das variações",
+      "desde": "31/12, 19:05",
+      "entregas": [],
+      "revisando_de": ""
+    },
+    {
+      "id": "grok",
+      "nome": "Grok (Grok Build)",
+      "papel": "Interface e design",
+      "status": "livre",
+      "tarefa": "Livre.",
+      "balao": "Livre",
+      "desde": "",
+      "entregas": [],
+      "revisando_de": ""
+    },
+    {
+      "id": "codex",
+      "nome": "Codex",
+      "papel": "Qualidade, revisão e testes",
+      "status": "aguardando",
+      "tarefa": "Aguardando para revisar o PR #11.",
+      "balao": "Aguardando o PR #11",
+      "desde": "31/12, 19:05",
+      "entregas": [],
+      "revisando_de": ""
+    },
+    {
+      "id": "kimi",
+      "nome": "Kimi K3",
+      "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
+      "status": "livre",
+      "tarefa": "Livre.",
+      "balao": "Livre",
+      "desde": "",
+      "entregas": [],
+      "revisando_de": ""
+    }
+  ],
+  "agora": [
+    {
+      "quem": "ceo",
+      "texto": "Coordenando o ajuste final do Brabus Resultados v2: mostrar o mês anterior ao lado das variações."
+    },
+    {
+      "quem": "claude",
+      "texto": "Incluindo o valor do mês anterior ao lado das variações no Brabus Resultados v2."
+    },
+    {
+      "quem": "grok",
+      "texto": "Livre."
+    },
+    {
+      "quem": "codex",
+      "texto": "Aguardando para revisar o PR #11."
+    },
+    {
+      "quem": "kimi",
+      "texto": "Livre."
+    }
+  ],
+  "entregas": [
+    {
+      "quando": "31/12, 16:19",
+      "texto": "Rodada 5 com aceite real."
+    },
+    {
+      "quando": "31/12, 16:13",
+      "texto": "PR #10: serviço de voz publicado."
+    },
+    {
+      "quando": "31/12, 15:30",
+      "texto": "PR #9: nova abertura e visual alinhado ao portal."
+    },
+    {
+      "quando": "31/12, 15:05",
+      "texto": "Equipe de IAs migrada para a nuvem."
+    }
+  ]
+}
