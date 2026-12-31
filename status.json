@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T22:50:40.116Z",
+  "atualizado_em": "2026-12-31T22:51:33.029Z",
   "agentes": [
     {
       "id": "ceo",
@@ -8,7 +8,7 @@
       "status": "coordenando",
       "tarefa": "Integrar e coordenar a rodada 7",
       "balao": "",
-      "desde": "31/12, 19:50",
+      "desde": "31/12, 19:51",
       "entregas": [],
       "revisando_de": ""
     },
@@ -19,7 +19,7 @@
       "status": "trabalhando",
       "tarefa": "Corrigir voz apontada pelo Codex e criar função aditiva",
       "balao": "",
-      "desde": "31/12, 19:50",
+      "desde": "31/12, 19:51",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -32,7 +32,7 @@
       "status": "aguardando",
       "tarefa": "Abertura ajustada; aguardando revisão",
       "balao": "",
-      "desde": "31/12, 19:50",
+      "desde": "31/12, 19:51",
       "entregas": [],
       "revisando_de": ""
     },
@@ -43,7 +43,7 @@
       "status": "revisando",
       "tarefa": "Revisar abertura em Three.js feita pelo Grok",
       "balao": "",
-      "desde": "31/12, 19:50",
+      "desde": "31/12, 19:51",
       "entregas": [
         "Revisou e aprovou o PR #11"
       ],
@@ -53,10 +53,10 @@
       "id": "kimi",
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
-      "status": "revisando",
-      "tarefa": "Conferir quantidades do Codex contra as RPCs",
+      "status": "trabalhando",
+      "tarefa": "Trocar valor real antigo em fixture de teste por fictício",
       "balao": "",
-      "desde": "31/12, 19:50",
+      "desde": "31/12, 19:51",
       "entregas": [],
       "revisando_de": ""
     }
@@ -80,7 +80,7 @@
     },
     {
       "quem": "kimi",
-      "texto": "Conferir quantidades do Codex contra as RPCs"
+      "texto": "Trocar valor real antigo em fixture de teste por fictício"
     }
   ],
   "entregas": [
