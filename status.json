@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T23:07:54.037Z",
+  "atualizado_em": "2026-12-31T20:11:37-03:00",
   "agentes": [
     {
       "id": "ceo",
@@ -40,10 +40,10 @@
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "aguardando",
-      "tarefa": "Auditoria concluída; aguardando o Grok para revisar",
-      "balao": "",
-      "desde": "31/12, 20:07",
+      "status": "trabalhando",
+      "tarefa": "Desenhando a guilda em pixel art",
+      "balao": "Desenhando a guilda",
+      "desde": "31/12, 20:11",
       "entregas": [
         "Revisou e aprovou o PR #11"
       ],
@@ -53,12 +53,12 @@
       "id": "kimi",
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
-      "status": "aguardando",
-      "tarefa": "Aguardando implementação para conferir e revisar",
-      "balao": "",
-      "desde": "31/12, 20:07",
+      "status": "revisando",
+      "tarefa": "Revisando a interface do escritório",
+      "balao": "Revisando a interface",
+      "desde": "31/12, 20:11",
       "entregas": [],
-      "revisando_de": ""
+      "revisando_de": "codex"
     }
   ],
   "agora": [
@@ -76,11 +76,11 @@
     },
     {
       "quem": "codex",
-      "texto": "Auditoria concluída; aguardando o Grok para revisar"
+      "texto": "Desenhando a guilda em pixel art"
     },
     {
       "quem": "kimi",
-      "texto": "Aguardando implementação para conferir e revisar"
+      "texto": "Revisando a interface do escritório"
     }
   ],
   "entregas": [
