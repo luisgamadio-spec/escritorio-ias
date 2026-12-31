@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-31T23:45:24.562Z",
+  "atualizado_em": "2026-12-31T23:49:30.778Z",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Grok Bot",
       "papel": "CEO do Portal F&I",
-      "status": "aguardando",
-      "tarefa": "PR da rodada 8 aberto; testes finais em execução",
+      "status": "coordenando",
+      "tarefa": "Testar movimento em cada estado após o merge",
       "balao": "",
-      "desde": "31/12, 20:45",
+      "desde": "31/12, 20:49",
       "entregas": [],
       "revisando_de": ""
     },
@@ -19,7 +19,7 @@
       "status": "livre",
       "tarefa": "Sem tarefa nesta rodada",
       "balao": "",
-      "desde": "31/12, 20:45",
+      "desde": "31/12, 20:49",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -30,9 +30,9 @@
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
       "status": "livre",
-      "tarefa": "Animação concluída e aprovada",
+      "tarefa": "Rodada 8 mesclada",
       "balao": "",
-      "desde": "31/12, 20:45",
+      "desde": "31/12, 20:49",
       "entregas": [],
       "revisando_de": ""
     },
@@ -41,9 +41,9 @@
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
       "status": "livre",
-      "tarefa": "Revisão final aprovada",
+      "tarefa": "Rodada 8 mesclada",
       "balao": "",
-      "desde": "31/12, 20:45",
+      "desde": "31/12, 20:49",
       "entregas": [
         "Revisou e aprovou o PR #11",
         "Novo visual do Escritório das IAs em pixel art"
@@ -55,9 +55,9 @@
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
       "status": "livre",
-      "tarefa": "Fora desta rodada por limite de uso",
+      "tarefa": "Rodada 8 mesclada",
       "balao": "",
-      "desde": "31/12, 20:45",
+      "desde": "31/12, 20:49",
       "entregas": [],
       "revisando_de": ""
     }
@@ -65,7 +65,7 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "PR da rodada 8 aberto; testes finais em execução"
+      "texto": "Testar movimento em cada estado após o merge"
     },
     {
       "quem": "claude",
@@ -73,15 +73,15 @@
     },
     {
       "quem": "grok",
-      "texto": "Animação concluída e aprovada"
+      "texto": "Rodada 8 mesclada"
     },
     {
       "quem": "codex",
-      "texto": "Revisão final aprovada"
+      "texto": "Rodada 8 mesclada"
     },
     {
       "quem": "kimi",
-      "texto": "Fora desta rodada por limite de uso"
+      "texto": "Rodada 8 mesclada"
     }
   ],
   "entregas": [
