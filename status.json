@@ -1,15 +1,17 @@
 {
-  "atualizado_em": "2027-01-01T11:56:00-03:00",
+  "atualizado_em": "2027-01-01T12:19:00-03:00",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Atlas",
       "papel": "CEO Geral",
-      "status": "trabalhando",
-      "tarefa": "Atualizando o PC gamer do Luis: drivers, Windows e programas.",
-      "balao": "Atualizando o PC do Luis",
-      "desde": "01/01, 11:50",
-      "entregas": [],
+      "status": "aguardando",
+      "tarefa": "PC do Luis atualizado; aguardando o reinício.",
+      "balao": "Aguardando próximo pedido",
+      "desde": "01/01, 12:19",
+      "entregas": [
+        "PC do Luis atualizado (drivers, Windows e programas)"
+      ],
       "revisando_de": ""
     },
     {
@@ -70,7 +72,7 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Atualizando o PC gamer do Luis: drivers, Windows e programas."
+      "texto": "PC do Luis atualizado; aguardando o reinício."
     },
     {
       "quem": "claude",
