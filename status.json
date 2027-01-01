@@ -1,9 +1,9 @@
 {
-  "atualizado_em": "2026-12-31T22:00:02-03:00",
+  "atualizado_em": "2026-12-31T22:13:32-03:00",
   "agentes": [
     {
       "id": "ceo",
-      "nome": "Grok Bot",
+      "nome": "Atlas",
       "papel": "CEO Geral",
       "status": "aguardando",
       "tarefa": "Aguardando próximo pedido",

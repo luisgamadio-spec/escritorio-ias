@@ -5,7 +5,7 @@ const clamp = (v,a,b)=>Math.max(a,Math.min(b,v));
 const active = s => s==='trabalhando'||s==='coordenando';
 
 const corp2People = {
-  ceo:['GB','#c17a49','#d39b76','#302722'],
+  ceo:['AT','#c17a49','#d39b76','#302722'],
   claude:['CL','#985342','#f0bb94','#733e2d'],
   grok:['GR','#526d78','#a86e4f','#201e21'],
   codex:['CX','#4b5980','#e7ad87','#443327'],
@@ -320,7 +320,7 @@ function startScene2D(reason){
 
 let viewChoice='auto';
 let sceneApi=null;
-const SHORT3={ceo:'Grok Bot',claude:'Claude',grok:'Grok',codex:'Codex',kimi:'Kimi'};
+const SHORT3={ceo:'Atlas',claude:'Claude',grok:'Grok',codex:'Codex',kimi:'Kimi'};
 const STATUS_TONE={coordenando:'#e8783a',trabalhando:'#e8783a',aguardando:'#d98a55',livre:'#8ea07a',revisando:'#ee4b57'};
 const onClick=e=>{
  const box=$('map').getBoundingClientRect();
@@ -1735,7 +1735,7 @@ function renderUsage(rows,failed=false){
     const d=(!failed&&(c.id==="grok_cli"?grok:data[c.id]))||{};
     const card=el("div","usage-card");card.dataset.usage=c.id;
     card.append(el("h3","",c.name));
-    if(c.id==="grok_cli")card.title="Limite compartilhado entre Grok Bot e Grok CLI";
+    if(c.id==="grok_cli")card.title="Limite compartilhado entre Atlas e Grok CLI";
     const available=c.id==="chatgpt"||c.id==="grok_cli"||d.percentual_limite_disponivel===true;
     const valid=failed||!available?[]:c.keys.filter(k=>Number.isFinite(d["uso_"+k+"_pct"]));
     if(!valid.length)card.append(el("div","usage-empty","sem leitura"));

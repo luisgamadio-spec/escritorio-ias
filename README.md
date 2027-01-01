@@ -1,6 +1,6 @@
 # Escritório das IAs
 
-Escritório corporativo em 3D com Three.js r160 local, para acompanhar a equipe de IAs do Portal F&I: Grok Bot (CEO), Claude Code, Grok Build, Codex e Kimi K3.
+Escritório corporativo em 3D com Three.js r160 local, para acompanhar a equipe de IAs do Portal F&I: Atlas (CEO), Claude Code, Grok Build, Codex e Kimi K3.
 
 **App:** https://luisgamadio-spec.github.io/escritorio-ias/
 
