@@ -962,13 +962,25 @@ function bootOffice3D(THREE,onLost){
   ergoChair(chair,spec.ceo);
   const sit=localToWorld(spec.x,spec.z,spec.face,0,spec.d/2+0.48);
   const stand=localToWorld(spec.x,spec.z,spec.face,0.72,spec.d/2+0.42);
-  desks[spec.id]={...spec,group:g,sit,stand,lamp,look:spec.face+Math.PI};
+  const wait=waitSpot(spec);
+  desks[spec.id]={...spec,group:g,sit,stand,wait,lamp,look:spec.face+Math.PI};
   pickables.push(g);
   const bw=Math.abs(Math.cos(spec.face))*spec.w+Math.abs(Math.sin(spec.face))*(spec.d+1.05);
   const bd=Math.abs(Math.sin(spec.face))*spec.w+Math.abs(Math.cos(spec.face))*(spec.d+1.05);
   block(spec.x,spec.z,bw,bd,0.06);
   contact(spec.x,spec.z,spec.w*0.55,0.82);
-  walkPads.push(sit,stand);
+  walkPads.push(sit,stand,wait);
+ }
+ function waitSpot(spec){
+  const tall=KIND==='tall';
+  const aisle=spec.face>0?1:-1;
+  if(spec.id==='ceo'){
+   return {x:spec.x+aisle*(tall?1.12:1.32),z:spec.z+(tall?1.18:1.28)};
+  }
+  const back=spec.id==='claude'||spec.id==='grok';
+  const side=tall?1.18:1.42;
+  const dz=back?(tall?-1.08:-1.22):(tall?1.16:1.32);
+  return {x:spec.x+aisle*side,z:spec.z+dz};
  }
  PLAN.posts.forEach(addDesk);
 
@@ -1235,7 +1247,7 @@ function bootOffice3D(THREE,onLost){
    }else if(active(a.status)){
     goal={x:home.sit.x,z:home.sit.z};
    }else{
-    goal=home.idle??=nearestFree(home.stand.x,home.stand.z);
+    goal=home.idle??=nearestFree(home.wait.x,home.wait.z);
    }
    p.away=false;
    p.destGoal=goal;
