@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-31T23:58:11.802Z",
+  "atualizado_em": "2026-12-31T21:06:30-03:00",
   "agentes": [
     {
       "id": "ceo",
@@ -29,10 +29,10 @@
       "id": "grok",
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
-      "status": "livre",
-      "tarefa": "Rodada 8 concluída",
-      "balao": "",
-      "desde": "31/12, 20:58",
+      "status": "trabalhando",
+      "tarefa": "Criando o escritório corporativo em 3D",
+      "balao": "Criando o escritório 3D",
+      "desde": "31/12, 21:06",
       "entregas": [],
       "revisando_de": ""
     },
@@ -40,10 +40,10 @@
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "livre",
-      "tarefa": "Rodada 8 concluída",
-      "balao": "",
-      "desde": "31/12, 20:58",
+      "status": "trabalhando",
+      "tarefa": "Criando a versão 2D do escritório",
+      "balao": "Criando a versão 2D",
+      "desde": "31/12, 21:06",
       "entregas": [
         "Revisou e aprovou o PR #11",
         "Novo visual do Escritório das IAs em pixel art"
@@ -54,10 +54,10 @@
       "id": "kimi",
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
-      "status": "livre",
-      "tarefa": "Rodada 8 concluída",
-      "balao": "",
-      "desde": "31/12, 20:58",
+      "status": "trabalhando",
+      "tarefa": "Criando a interface corporativa",
+      "balao": "Criando a interface",
+      "desde": "31/12, 21:06",
       "entregas": [],
       "revisando_de": ""
     }
@@ -73,15 +73,15 @@
     },
     {
       "quem": "grok",
-      "texto": "Rodada 8 concluída"
+      "texto": "Criando o escritório corporativo em 3D"
     },
     {
       "quem": "codex",
-      "texto": "Rodada 8 concluída"
+      "texto": "Criando a versão 2D do escritório"
     },
     {
       "quem": "kimi",
-      "texto": "Rodada 8 concluída"
+      "texto": "Criando a interface corporativa"
     }
   ],
   "entregas": [
