@@ -1,15 +1,15 @@
 {
   "id": "./",
-  "name": "Escritório das IAs",
+  "name": "Escritório das IAs — Portal F&I",
   "short_name": "Escritório IAs",
-  "description": "Acompanhe a equipe de IAs do Portal F&I em um escritório animado.",
+  "description": "Dashboard executivo da equipe de IAs do Portal F&I: escritório em 3D, status em tempo real, uso e entregas.",
   "lang": "pt-BR",
   "dir": "ltr",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
   "icons": [
     {
       "src": "./icons/icon-192.png",

@@ -1,6 +1,6 @@
 # Escritório das IAs
 
-Escritório animado em pixel art, visto de cima, para acompanhar a equipe de IAs do Portal F&I: Grok Bot (CEO), Claude Code, Grok Build, Codex e Kimi K3.
+Escritório corporativo em 3D com Three.js r160 local, para acompanhar a equipe de IAs do Portal F&I: Grok Bot (CEO), Claude Code, Grok Build, Codex e Kimi K3.
 
 **App:** https://luisgamadio-spec.github.io/escritorio-ias/
 
@@ -13,7 +13,7 @@ Aplicativo instalável (PWA), feito com HTML, CSS e JavaScript puros. Consulta `
 - **PC com Windows:** abra o app no Chrome e clique no ícone **Instalar**, à direita da barra de endereço. Depois clique em **Instalar**.
 - **Android:** abra o app no Chrome, toque no menu de três pontos e em **Adicionar à tela inicial** ou **Instalar app**. Confirme em **Instalar**.
 
-O app também mostra um botão **Instalar app** quando o navegador permite a instalação.
+O app também mostra um botão **Instalar** quando o navegador permite a instalação.
 
 ## Atualizar os dados
 
@@ -71,7 +71,7 @@ A tela consulta os dados a cada 30 segundos depois que a nova versão chega ao G
 | `atualizado_em` | Data e hora ISO 8601 com fuso horário. Se omitido, o script usa o horário atual de Brasília. Também aceita o formato anterior `31/12/2026, 19h05`. |
 | `agentes` | Lista com um ou mais personagens. Os que não forem enviados permanecem como estão. |
 | `agentes[].id` | Obrigatório: `ceo`, `claude`, `grok`, `codex` ou `kimi`. |
-| `agentes[].nome`, `papel` | Nome e função exibidos abaixo da mesa. |
+| `agentes[].nome`, `papel` | Nome e função exibidos na ficha da IA. |
 | `agentes[].status` | `coordenando`, `trabalhando`, `aguardando`, `revisando` ou `livre`. Quem está livre fica parado. |
 | `agentes[].tarefa` | Descrição da tarefa, exibida no painel. |
 | `agentes[].balao` | Texto curto acima do personagem (até 120 caracteres). Se a tarefa ou o status mudar e este campo não for enviado, o script gera um resumo. |
@@ -86,7 +86,7 @@ O script recusa campos desconhecidos, status inválidos e textos que contenham v
 
 ## Atualizações do aplicativo
 
-Na pasta de desenvolvimento, execute `node build.cjs` para gerar `repo/app.js` com `cena.js` e `controller.js`. A interface usa a fonte local VT323 (licença em `OFL.txt`). A preferência de movimento reduzido mantém a cena estática.
+Na pasta de desenvolvimento, execute `node build.cjs` para gerar `repo/app.js` com `cena2d.js`, `cena.js` e `controller.js`. A interface usa a fonte local IBM Plex Sans (licença em `fonts/OFL.txt`). A vista 2D estática pode ser selecionada no cabeçalho e é ativada automaticamente com movimento reduzido ou falha do WebGL.
 
 Os arquivos do aplicativo são buscados primeiro na rede; o cache do service worker é usado quando não há conexão. Ao alterar o conjunto de arquivos do aplicativo, atualize a lista `SHELL` e o nome `VERSION` em `sw.js`.
 

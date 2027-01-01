@@ -1,11 +1,12 @@
-const VERSION = "escritorio-ias-v3";
+const VERSION = "escritorio-ias-v4";
 const SHELL_CACHE = VERSION + "-shell";
 const DATA_CACHE = VERSION + "-data";
 const scope = self.registration.scope;
 const abs = (p) => new URL(p, scope).href;
 const SHELL = [
-  "./VT323-Regular.ttf", "./OFL.txt", "./stone.svg", "./gear.svg",
   "./", "./index.html", "./app.js", "./style.css", "./manifest.webmanifest",
+  "./fonts/IBMPlexSans-var.woff", "./fonts/OFL.txt",
+  "./vendor/three.module.min.js",
   "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png"
 ].map(abs);
 const STATUS = abs("./status.json");
