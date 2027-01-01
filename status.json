@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2027-01-01T16:48:00-03:00",
+  "atualizado_em": "2027-01-01T18:07:00-03:00",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Atlas",
       "papel": "CEO Geral",
-      "status": "aguardando",
-      "tarefa": "App do tablet: correção pronta para revisão",
-      "balao": "Aguardando a chave de assinatura",
-      "desde": "01/01, 16:48",
+      "status": "trabalhando",
+      "tarefa": "App do tablet: nova assinatura e instalação pelo cabo",
+      "balao": "Preparando a reinstalação",
+      "desde": "01/01, 18:06",
       "entregas": [
         "PC do Luis atualizado (drivers, Windows e programas)"
       ],
@@ -72,7 +72,7 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "App do tablet: correção pronta para revisão"
+      "texto": "App do tablet: nova assinatura e instalação pelo cabo"
     },
     {
       "quem": "claude",
