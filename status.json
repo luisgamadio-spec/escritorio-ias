@@ -6,8 +6,8 @@
       "nome": "Atlas",
       "papel": "CEO Geral",
       "status": "coordenando",
-      "tarefa": "Corrigindo a proteção do app de controle do tablet do Gui.",
-      "balao": "Corrigindo o app do tablet",
+      "tarefa": "App do tablet",
+      "balao": "Conferindo os ajustes",
       "desde": "01/01, 16:17",
       "entregas": [
         "PC do Luis atualizado (drivers, Windows e programas)"
@@ -18,10 +18,10 @@
       "id": "claude",
       "nome": "Claude Code",
       "papel": "Engenharia principal",
-      "status": "trabalhando",
-      "tarefa": "Corrigindo o bloqueio da tela de desinstalar no app do tablet.",
-      "balao": "App do tablet",
-      "desde": "01/01, 16:30",
+      "status": "livre",
+      "tarefa": "App do tablet: ajustes da revisão feitos",
+      "balao": "Terminei os ajustes",
+      "desde": "01/01, 16:33",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -32,7 +32,7 @@
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
       "status": "livre",
-      "tarefa": "Disponível",
+      "tarefa": "Livre.",
       "balao": "",
       "desde": "",
       "entregas": [
@@ -44,23 +44,23 @@
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "aguardando",
-      "tarefa": "Aguardando para revisar a correção do app do tablet.",
-      "balao": "Aguardando revisão",
-      "desde": "01/01, 16:30",
+      "status": "revisando",
+      "tarefa": "App do tablet",
+      "balao": "Segunda revisão",
+      "desde": "01/01, 16:34",
       "entregas": [
         "Versão 2D e revisão do escritório corporativo",
         "Revisou e aprovou o PR #11",
         "Novo visual do Escritório das IAs em pixel art"
       ],
-      "revisando_de": ""
+      "revisando_de": "claude"
     },
     {
       "id": "kimi",
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
       "status": "livre",
-      "tarefa": "Disponível",
+      "tarefa": "Livre.",
       "balao": "",
       "desde": "",
       "entregas": [
@@ -72,23 +72,23 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Corrigindo a proteção do app de controle do tablet do Gui."
+      "texto": "App do tablet"
     },
     {
       "quem": "claude",
-      "texto": "Corrigindo o bloqueio da tela de desinstalar no app do tablet."
+      "texto": "App do tablet: ajustes da revisão feitos"
     },
     {
       "quem": "grok",
-      "texto": "Disponível"
+      "texto": "Livre."
     },
     {
       "quem": "codex",
-      "texto": "Aguardando para revisar a correção do app do tablet."
+      "texto": "App do tablet"
     },
     {
       "quem": "kimi",
-      "texto": "Disponível"
+      "texto": "Livre."
     }
   ],
   "entregas": [
