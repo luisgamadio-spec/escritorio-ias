@@ -1,10 +1,10 @@
 {
-  "atualizado_em": "2026-12-31T21:06:30-03:00",
+  "atualizado_em": "2026-12-31T22:00:02-03:00",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Grok Bot",
-      "papel": "CEO do Portal F&I",
+      "papel": "CEO Geral",
       "status": "aguardando",
       "tarefa": "Aguardando próximo pedido",
       "balao": "",
@@ -29,22 +29,25 @@
       "id": "grok",
       "nome": "Grok (Grok Build)",
       "papel": "Interface e design",
-      "status": "trabalhando",
-      "tarefa": "Criando o escritório corporativo em 3D",
-      "balao": "Criando o escritório 3D",
-      "desde": "31/12, 21:06",
-      "entregas": [],
+      "status": "livre",
+      "tarefa": "Disponível",
+      "balao": "",
+      "desde": "",
+      "entregas": [
+        "Escritório corporativo das IAs em 3D"
+      ],
       "revisando_de": ""
     },
     {
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "trabalhando",
-      "tarefa": "Criando a versão 2D do escritório",
-      "balao": "Criando a versão 2D",
-      "desde": "31/12, 21:06",
+      "status": "livre",
+      "tarefa": "Disponível",
+      "balao": "",
+      "desde": "",
       "entregas": [
+        "Versão 2D e revisão do escritório corporativo",
         "Revisou e aprovou o PR #11",
         "Novo visual do Escritório das IAs em pixel art"
       ],
@@ -54,11 +57,13 @@
       "id": "kimi",
       "nome": "Kimi K3",
       "papel": "Checagem de dados contra a Análise Geral, documentação e pesquisa",
-      "status": "trabalhando",
-      "tarefa": "Criando a interface corporativa",
-      "balao": "Criando a interface",
-      "desde": "31/12, 21:06",
-      "entregas": [],
+      "status": "livre",
+      "tarefa": "Disponível",
+      "balao": "",
+      "desde": "",
+      "entregas": [
+        "Interface corporativa do Escritório das IAs"
+      ],
       "revisando_de": ""
     }
   ],
@@ -73,18 +78,22 @@
     },
     {
       "quem": "grok",
-      "texto": "Criando o escritório corporativo em 3D"
+      "texto": "Disponível"
     },
     {
       "quem": "codex",
-      "texto": "Criando a versão 2D do escritório"
+      "texto": "Disponível"
     },
     {
       "quem": "kimi",
-      "texto": "Criando a interface corporativa"
+      "texto": "Disponível"
     }
   ],
   "entregas": [
+    {
+      "quando": "31/12, 22:00",
+      "texto": "Escritório das IAs corporativo em 3D publicado."
+    },
     {
       "quando": "31/12, 20:23",
       "texto": "Novo visual do Escritório das IAs em pixel art publicado."
