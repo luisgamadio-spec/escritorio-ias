@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T22:53:00-03:00",
+  "atualizado_em": "2027-01-01T22:54:01-03:00",
   "agentes": [
     {
       "id": "ceo",
@@ -18,10 +18,10 @@
       "id": "claude",
       "nome": "Claude Code",
       "papel": "Engenharia principal",
-      "status": "livre",
-      "tarefa": "Livre (revisão independente concluída)",
-      "balao": "Veredito: APROVADO",
-      "desde": "01/01, 22:56",
+      "status": "trabalhando",
+      "tarefa": "Trabalhando numa tarefa da equipe.",
+      "balao": "Trabalhando",
+      "desde": "01/01, 22:54",
       "entregas": [
         "Mês anterior ao lado das variações (PR #11)"
       ],
@@ -76,7 +76,7 @@
     },
     {
       "quem": "claude",
-      "texto": "Livre (revisão independente concluída)"
+      "texto": "Trabalhando numa tarefa da equipe."
     },
     {
       "quem": "grok",
