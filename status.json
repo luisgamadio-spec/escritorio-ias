@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2027-01-01T22:56:00-03:00",
+  "atualizado_em": "2027-01-01T22:52:01-03:00",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Atlas",
       "papel": "CEO Geral",
-      "status": "aguardando",
-      "tarefa": "Aceite final e deploy do PR #1 (Brabus Resultados em produção)",
-      "balao": "PR #1 aberto e aprovado pelo Claude — aguardando banco/edge e aceite final",
-      "desde": "01/01, 22:56",
+      "status": "livre",
+      "tarefa": "Sem tarefa ativa no momento.",
+      "balao": "Livre",
+      "desde": "",
       "entregas": [
         "PC do Luis atualizado (drivers, Windows e programas)"
       ],
@@ -72,7 +72,7 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Aceite final e deploy do PR #1 (Brabus Resultados em produção)"
+      "texto": "Sem tarefa ativa no momento."
     },
     {
       "quem": "claude",
