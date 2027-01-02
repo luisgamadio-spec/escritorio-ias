@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2027-01-01T22:52:01-03:00",
+  "atualizado_em": "2027-01-01T22:53:00-03:00",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Atlas",
       "papel": "CEO Geral",
-      "status": "livre",
-      "tarefa": "Sem tarefa ativa no momento.",
-      "balao": "Livre",
-      "desde": "",
+      "status": "coordenando",
+      "tarefa": "Go-live Brabus Resultados em produção",
+      "balao": "Etapa 1/2: movendo SQL e testes para repo privado e fazendo backup da matriz",
+      "desde": "01/01, 22:53",
       "entregas": [
         "PC do Luis atualizado (drivers, Windows e programas)"
       ],
@@ -72,7 +72,7 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Sem tarefa ativa no momento."
+      "texto": "Go-live Brabus Resultados em produção"
     },
     {
       "quem": "claude",
