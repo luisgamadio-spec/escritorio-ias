@@ -1753,6 +1753,7 @@ function renderUsage(rows,failed=false){
       track.setAttribute("aria-valuenow",String(pct));
       row.append(el("span","usage-window",usagePeriods[k]),track,el("b","usage-value",text));
       card.append(row);
+      if(reset&&usageDate(reset)!=="—")card.append(el("div","usage-reset","renova "+usageDate(reset)));
     }
     fragment.append(card);
   }
