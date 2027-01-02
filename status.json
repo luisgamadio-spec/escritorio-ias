@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2027-01-01T23:05:03-03:00",
+  "atualizado_em": "2027-01-01T23:29:26-03:00",
   "agentes": [
     {
       "id": "ceo",
       "nome": "Atlas",
       "papel": "CEO Geral",
-      "status": "livre",
-      "tarefa": "Brabus Resultados em produção: aceite MASTER aprovado",
-      "balao": "Livre",
-      "desde": "",
+      "status": "trabalhando",
+      "tarefa": "Diagnóstico e limpeza segura do Surface Pro 11",
+      "balao": "Diagnosticando o Surface",
+      "desde": "01/01, 23:29",
       "entregas": [
         "PC do Luis atualizado (drivers, Windows e programas)"
       ],
@@ -72,7 +72,7 @@
   "agora": [
     {
       "quem": "ceo",
-      "texto": "Brabus Resultados em produção: aceite MASTER aprovado"
+      "texto": "Diagnóstico e limpeza segura do Surface Pro 11"
     },
     {
       "quem": "claude",
