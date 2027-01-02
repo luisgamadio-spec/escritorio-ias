@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T22:26:00-03:00",
+  "atualizado_em": "2027-01-01T22:32:00-03:00",
   "agentes": [
     {
       "id": "ceo",
@@ -7,7 +7,7 @@
       "papel": "CEO Geral",
       "status": "coordenando",
       "tarefa": "Brabus Resultados em produção",
-      "balao": "Mapeando diferenças entre homolog e produção + perfis de acesso",
+      "balao": "Codex implementando o port mínimo e travas de perfil",
       "desde": "01/01, 22:26",
       "entregas": [
         "PC do Luis atualizado (drivers, Windows e programas)"
@@ -44,10 +44,10 @@
       "id": "codex",
       "nome": "Codex",
       "papel": "Qualidade, revisão e testes",
-      "status": "livre",
-      "tarefa": "Livre.",
-      "balao": "Livre",
-      "desde": "",
+      "status": "trabalhando",
+      "tarefa": "Port mínimo Brabus Resultados + travas de perfil",
+      "balao": "Adaptando brabus-v2, menu, rota, RPCs e edge function",
+      "desde": "01/01, 22:32",
       "entregas": [
         "Versão 2D e revisão do escritório corporativo",
         "Revisou e aprovou o PR #11",
@@ -84,7 +84,7 @@
     },
     {
       "quem": "codex",
-      "texto": "Livre."
+      "texto": "Port mínimo Brabus Resultados + travas de perfil"
     },
     {
       "quem": "kimi",
