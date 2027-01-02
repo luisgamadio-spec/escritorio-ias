@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2027-01-01T22:56:01-03:00",
+  "atualizado_em": "2027-01-01T22:58:00-03:00",
   "agentes": [
     {
       "id": "ceo",
@@ -7,7 +7,7 @@
       "papel": "CEO Geral",
       "status": "coordenando",
       "tarefa": "Go-live Brabus Resultados em produção",
-      "balao": "Etapa 1/2: movendo SQL e testes para repo privado e fazendo backup da matriz",
+      "balao": "Etapa 3/4: aplicando migração SQL e publicando brabus-v2-voz-prod",
       "desde": "01/01, 22:53",
       "entregas": [
         "PC do Luis atualizado (drivers, Windows e programas)"
